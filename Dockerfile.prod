@@ -3,7 +3,7 @@
 # Base image updates are tracked in the platform changelog
 ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/customer-profile
-FROM eclipse-temurin:17.0.9_9-jre-focal
+FROM eclipse-temurin:17.0.21.1_2-jre-jammy
 LABEL org.opencontainers.image.title="customer-profile"
 ENV JAVA_OPTS="-Xms256m -Xmx512m"
 WORKDIR /opt/app
