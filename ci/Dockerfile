@@ -3,7 +3,7 @@
 # Owner: team-identity
 # Image: registry.sg-vul-app.example/customer-profile
 ARG APP_VERSION=2.9.0
-FROM eclipse-temurin:17-jdk
+FROM eclipse-temurin:17.0.21.1_2-jdk
 LABEL org.opencontainers.image.title="customer-profile-ci"
 ENV CI=true MAVEN_OPTS=-Xmx1g
 WORKDIR /build
